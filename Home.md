@@ -546,9 +546,5 @@ In this article, we have described and demonstrated the code for drawing these s
 
 I enjoyed every bit of writing this code, especially the first time things moved on the screen in 3D, when the sliders were moved, was thrilling. I hope you enjoy working with the application, and viewing these curves and surfaces changing dynamically when the control points are changed using their sliders. If you find any unexpected behaviour in the application, please write to me in the Comments section below. Even otherwise, please send in your comments.
 
-You can also download the code at https://github.com/amarnaths0005/3DCurvesSurfaces.
-
-You can work on the application at https://amarnaths0005.github.io/3DCurvesSurfaces/#two.
-
 Acknowledgements
 I am grateful to my Professor at the Department of Mechanical Engineering, Indian Institute of Science, Bangalore, for having taught this course when I was a student there.
